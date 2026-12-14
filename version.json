@@ -1,7 +1,7 @@
 {
-    "version":  "1.6.0",
+    "version":  "1.7.0",
     "publishedAt":  "2026-12-14",
-    "notes":  "1. 完整保留 1.5 版「呆猫八条」记账桌面图标与启动页，以及首页总剩余与资产实时同步功能\n2. 「我的」页补齐独立的「自动更新」开关选项（可自由开关启动自动检测，并支持预先开启应用内直装授权）\n3. 全新安卓原生应用内下载校验与直装引擎（V1+V2+V3 全签名，完全不经过手机自带浏览器，彻底绕开浏览器下载拦截），并内置一键转发 QQ / 保存 Download 目录双防拦截备用通道",
-    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v1.6.0/QingLedger-v1.6.0.apk",
-    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v1.6.0"
+    "notes":  "1. 新增「微信 / 支付宝导出账单智能导入」（支持微信 .xlsx/.csv 与支付宝 GBK .csv/.xlsx）\n2. 自动读取账单中的付款来源（支付方式/收付款方式），精准识别具体银行卡及尾号并扣减对应银行卡余额；遇到未添加的银行卡支持自动建卡扣款，支持组合支付银行卡提取\n3. 内置交易单号防重复导入、全额退款/交易关闭自动过滤、部分退款自动折算净支出以及大学生消费分类智能匹配",
+    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v1.7.0/QingLedger-v1.7.0.apk",
+    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v1.7.0"
 }
