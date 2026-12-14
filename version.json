@@ -1,7 +1,7 @@
 {
-    "version":  "1.4.0",
+    "version":  "1.5.1",
     "publishedAt":  "2026-12-14",
-    "notes":  "1. 打通「明细」首页与「资产」页实时同步：左边首页最上方大字「当前总剩余」直接同步所有微信、支付宝及银行卡的总余额，不再显示为 0\n2. 在「资产」页修改/添加卡内余额时，支持可选勾选“同时将变动差额记入本月收入/支出明细”\n3. 首页新增「当月净收支」小标签与「管理资产 ›」一键跳转入口",
-    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v1.4.0/QingLedger-v1.4.0.apk",
-    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v1.4.0"
+    "notes":  "1. 更换全新「呆猫八条」风格记账桌面图标与启动页\n2. 保留 GitHub 在线自动检测更新，并新增「App 内直接下载并转发到 QQ 安装」防风控通道，绕开手机浏览器风控拦截\n3. 首页最上方「当前总剩余」与「资产」页所有微信、支付宝及各大银行余额实时 100% 同步",
+    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v1.5.1/QingLedger-v1.5.1.apk",
+    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v1.5.1"
 }
