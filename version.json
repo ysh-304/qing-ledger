@@ -1,7 +1,7 @@
 {
-    "version":  "1.8.0",
+    "version":  "1.9.0",
     "publishedAt":  "2026-12-14",
-    "notes":  "1. 「资产」页与「记一笔」抽屉中的各大银行卡支持一键整组折叠/展开（自动记住折叠状态），并新增「折叠空卡」与「一键清理 0 余额闲置卡」功能\n2. 每张固定银行卡卡片左下角直接新增显眼的「删除」按钮：无流水卡片一键确认即删且刷新不反弹；已有账单流水的银行卡也支持选择“将账单转移至微信/其他卡后删除”或“连同账单一起删除”\n3. 「记一笔」资金来源区右上角同步支持「折叠银行」与「删卡」快捷移除模式",
-    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v1.8.0/QingLedger-v1.8.0.apk",
-    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v1.8.0"
+    "notes":  "1. 资产页银行卡折叠升级：各大银行卡默认收纳为精致卡包总览卡片（带微缩徽章预览，点击一键展开/收起），同一银行有多张卡时自动聚合成可折叠子分组\n2. 新增银行卡尾号编辑与卡种区分：支持随时设置/修改卡尾号，并区分储蓄卡、信用卡（支持负余额待还账单）、校园联名卡、工资/兼职卡、社保/医保卡及自定义类型\n3. 全链路联动：记账选卡、明细按尾号搜索及微信/支付宝账单导入均支持按尾号与卡种精准识别匹配",
+    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v1.9.0/QingLedger-v1.9.0.apk",
+    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v1.9.0"
 }
