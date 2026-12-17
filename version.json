@@ -1,7 +1,7 @@
 {
-    "version":  "1.9.0",
-    "publishedAt":  "2026-12-14",
-    "notes":  "1. 资产页银行卡折叠升级：各大银行卡默认收纳为精致卡包总览卡片（带微缩徽章预览，点击一键展开/收起），同一银行有多张卡时自动聚合成可折叠子分组\n2. 新增银行卡尾号编辑与卡种区分：支持随时设置/修改卡尾号，并区分储蓄卡、信用卡（支持负余额待还账单）、校园联名卡、工资/兼职卡、社保/医保卡及自定义类型\n3. 全链路联动：记账选卡、明细按尾号搜索及微信/支付宝账单导入均支持按尾号与卡种精准识别匹配",
-    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v1.9.0/QingLedger-v1.9.0.apk",
-    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v1.9.0"
+    "version":  "2.0.0",
+    "publishedAt":  "2026-12-17",
+    "notes":  "1. 记账数字键盘交互大升级：每次点击添加新账单时键盘自动弹出，输完金额点击「保存金额」自动算出算式结果并收起键盘，完整释放分类、银行卡、日期与备注操作空间\n2. 键盘收起后保持不打扰，直到再次点击顶部金额区域才会重新弹出；编辑已有账单时默认收起键盘，点击金额后再按需唤起\n3. 键盘收起态底部提供清爽单行「再记一笔 / 保存账单」操作栏，并自动避让备注输入法键盘",
+    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v2.0.0/QingLedger-v2.0.0.apk",
+    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v2.0.0"
 }
