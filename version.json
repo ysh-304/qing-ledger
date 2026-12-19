@@ -1,7 +1,7 @@
 {
-    "version":  "2.1.0",
-    "publishedAt":  "2026-12-17",
-    "notes":  "1. 新增账单实时时间自动导入：每次记账自动读取并实时同步手机系统时间（精确到秒 HH:mm:ss），保存瞬间自动写入真实记录时刻\n2. 灵活补记与防误改：记账弹窗支持点击时间手动微调或点「此刻」恢复实时同步；编辑历史账单精准保留原记录时间不误覆盖\n3. 全链路时间联动：首页明细展示每笔记录时间并按同日时间倒序排列（自动还原历史账单时间），微信/支付宝账单导入保留原交易时间，CSV 导出同步新增「时间」列",
-    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v2.1.0/QingLedger-v2.1.0.apk",
-    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v2.1.0"
+    "version":  "2.2.0",
+    "publishedAt":  "2026-12-19",
+    "notes":  "1. 全项目代码架构重构与性能优化（100% 保持全部原有功能与数据结构不变）\n2. 首屏启动加速：Excel 账单解析引擎改为按需异步加载，首屏核心包体积缩减 42%，打开软件更轻快\n3. 底层稳定性增强：模块化拆解资产页、记账抽屉、统计图表与账单导入引擎，完善提示定时器与安卓原生更新插件线程资源回收",
+    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v2.2.0/QingLedger-v2.2.0.apk",
+    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v2.2.0"
 }
