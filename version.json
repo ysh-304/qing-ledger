@@ -1,7 +1,7 @@
 {
-    "version":  "2.3.0",
+    "version":  "2.4.0",
     "publishedAt":  "2026-12-20",
-    "notes":  "1. 修复支出/收入分类添加后无法删除的问题：记账抽屉新增「删分类」快捷删除模式与「管理」直达入口；2. 加固收支分类管理弹窗滚屏布局、新增分类自动排在「其他」之前并滚动定位高亮，编辑分类表单同步支持直接删除。",
-    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v2.3.0/QingLedger-v2.3.0.apk",
-    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v2.3.0"
+    "notes":  "1. 彻底重构应用内更新引擎：新增 Android 原生免 CORS 并发更新检测，淘汰长缓存旧节点，改用 EdgeOne/gh-proxy.org/cdn.jsdelivr 等国内高速源并发取最高版本，秒级推送新版；2. 新增 App 从后台切回前台自动静默检测与底部「我的」新版红点提示；3. 重排国内实测高速 APK 下载线路，提升应用内一键直装成功率。",
+    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v2.4.0/QingLedger-v2.4.0.apk",
+    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v2.4.0"
 }
