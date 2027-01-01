@@ -1,8 +1,8 @@
 {
-    "version":  "2.5.0",
+    "version":  "2.6.0",
     "publishedAt":  "2027-01-01",
-    "notes":  "1. 本地存储防损毁保护：损坏 JSON 冻结防覆盖并弹出抢救告警，新增写入异常捕获、冷启动去重、5MB 容量条与 Android 原生自动镜像备份\n2. 修复微信/支付宝账单导入中还花呗与信用卡还款被跳过导致的余额失真，标注组合支付提示，增强备份合并 externalId 去重\n3. 应用内更新链路补齐 apkSha256 完整性校验，发版自动写入并验真哈希",
-    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v2.5.0/QingLedger-v2.5.0.apk",
-    "apkSha256":  "8afacbb8536fc2a583d82b169e75e6d1cf44c06ea103832e0c103bc86ecad3ca",
-    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v2.5.0"
+    "notes":  "1. 新增 WebDAV 云备份与一键恢复（原生直连免跨域、支持坚果云预设、强制 HTTPS 与跨主机重定向防护、应用密码加密隔离存储及防抖节流自动同步）\n2. 明细页新增跨月全局搜索（本月/全部一键切换、跨月历史空态直达、带年份日期头与净收支命中汇总）\n3. 新增 AA 拼单/退款关联冲抵（余额守恒且不虚增收支、支出详情一键发起冲抵、支持多笔冲抵与跨月归属、统一全站统计与预算口径及 CSV 冲抵说明）",
+    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v2.6.0/QingLedger-v2.6.0.apk",
+    "apkSha256":  "140435e4b3777ae23de4de0834f7defa7f189b9aeb1a05c5d834b14a55be25b9",
+    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v2.6.0"
 }
