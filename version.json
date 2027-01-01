@@ -1,8 +1,8 @@
 {
-    "version":  "2.7.0",
-    "publishedAt":  "2027-01-01",
-    "notes":  "1. 新增标准深色模式与三态主题系统（跟随系统/浅色/深色，零白屏闪烁、支持 light-dark() 与旧版安卓兜底并联动状态栏）\n2. 全面视觉减法与移动端层级重塑：收紧明细页头部、导账单移出搜索行、胶囊筛选替代原生下拉、资产卡片极简化（删管与转账收纳进编辑抽屉）、轻融合呆猫八条视觉\n3. 统计页升级横向可滚柱状图（单日热区≥24px + 日均参考线）与语义按钮排行，并全量清零 Web 界面设计规范与无障碍审计项",
-    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v2.7.0/QingLedger-v2.7.0.apk",
-    "apkSha256":  "35c55aed5653312a99dbdcc5040729b9c248045b2806ff9645d8342a56da9dc3",
-    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v2.7.0"
+    "version":  "2.8.0",
+    "publishedAt":  "2027-01-02",
+    "notes":  "1. 精细化大学生高频收支分类：拆开零食与水果，独立奶茶咖啡、聚餐约饭、话费校园网、会员订阅、游戏消费、理发护肤、运动健身、人情恋爱、考证学费、长途旅游及家人补贴，并支持老版本无损自动升级；2. 全套重绘 31 个默认分类双色矢量图标，新增 62 个全场景扩展专属图标（按 8 大类分组）供自定义分类选取；3. 同步升级微信/支付宝账单智能分类规则与单元测试覆盖",
+    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v2.8.0/QingLedger-v2.8.0.apk",
+    "apkSha256":  "a6e6c2e42e8080ca16dd0136c542e6e588d6bffc4c9d080fc98b326fe7b52353",
+    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v2.8.0"
 }
