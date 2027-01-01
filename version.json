@@ -1,8 +1,8 @@
 {
-    "version":  "2.6.0",
+    "version":  "2.7.0",
     "publishedAt":  "2027-01-01",
-    "notes":  "1. 新增 WebDAV 云备份与一键恢复（原生直连免跨域、支持坚果云预设、强制 HTTPS 与跨主机重定向防护、应用密码加密隔离存储及防抖节流自动同步）\n2. 明细页新增跨月全局搜索（本月/全部一键切换、跨月历史空态直达、带年份日期头与净收支命中汇总）\n3. 新增 AA 拼单/退款关联冲抵（余额守恒且不虚增收支、支出详情一键发起冲抵、支持多笔冲抵与跨月归属、统一全站统计与预算口径及 CSV 冲抵说明）",
-    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v2.6.0/QingLedger-v2.6.0.apk",
-    "apkSha256":  "140435e4b3777ae23de4de0834f7defa7f189b9aeb1a05c5d834b14a55be25b9",
-    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v2.6.0"
+    "notes":  "1. 新增标准深色模式与三态主题系统（跟随系统/浅色/深色，零白屏闪烁、支持 light-dark() 与旧版安卓兜底并联动状态栏）\n2. 全面视觉减法与移动端层级重塑：收紧明细页头部、导账单移出搜索行、胶囊筛选替代原生下拉、资产卡片极简化（删管与转账收纳进编辑抽屉）、轻融合呆猫八条视觉\n3. 统计页升级横向可滚柱状图（单日热区≥24px + 日均参考线）与语义按钮排行，并全量清零 Web 界面设计规范与无障碍审计项",
+    "apkUrl":  "https://github.com/ysh-304/qing-ledger/releases/download/v2.7.0/QingLedger-v2.7.0.apk",
+    "apkSha256":  "35c55aed5653312a99dbdcc5040729b9c248045b2806ff9645d8342a56da9dc3",
+    "releasePageUrl":  "https://github.com/ysh-304/qing-ledger/releases/tag/v2.7.0"
 }
